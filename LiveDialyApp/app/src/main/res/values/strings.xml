@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">チャット型日記</string>
+    <string name="hint">日記を入力</string>
+    <string name="send">送信</string>
+    <string name="taihen_image">taihenImage</string>
+    <string name="menu_setting">設定</string>
+    <string name="menu_privacy_policy">プライバシーポリシー</string>
+    <string name="calendarBack">カレンダーバックボタン</string>
+    <string name="back">戻る</string>
+</resources>

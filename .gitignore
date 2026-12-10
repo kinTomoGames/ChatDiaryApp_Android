@@ -1,0 +1,20 @@
+# Signing keys and credentials
+**/KeyStore/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+key.properties
+keystore.properties
+.env
+.env.*
+
+# Firebase project configuration (provide your own locally)
+google-services.json
+
+# Local IDE settings and generated release packages
+.idea/
+*.apk
+*.aab
+**/release/output-metadata.json
